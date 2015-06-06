@@ -1,5 +1,5 @@
 # Robot parts
-A robot is made out of parts. Kubots have three replaceable parts: **The arms, the legs, the head**. The new parts that can be attached have special **functionalities**.
+A robot is made out of parts. Kubots have three replaceable parts: **The arms (the dominent arm), the legs (the boots), the head**. The new parts that can be attached have special **functionalities**.
 
 
 #Robot Part Functionalities
