@@ -12,9 +12,14 @@ The ones with [NON-COLLIDE] tag means the they will pass through anything
 * **Invincible**  : These hitbox will collide, but no damage will be taken
 * **Grab**      : These are used for the Grab reach of an entity [NON-COLLIDE]
 
-Interaction
+##Interaction
+
+**Inert** + **ANYTHING** = nothing
+
+**Damageable** + **Offensive** = take damage
+**Damageable** + **ANYTHING_ELSE ** = nothing
 
 
-
+**Offensive** + **Offensive** = if the difference between both attacks is more or less 5 they clash, otherwise the strongest one is prioritized
 
 
