@@ -11,6 +11,7 @@ the events => the event(s)
 Therefore, in order to implement a new feature, one must create a package with the following form  
 **FeatureName/**
 * Components/
+* Entities/ (For the Factories)
 * Systems/
 * Scripts/
 * Events/
