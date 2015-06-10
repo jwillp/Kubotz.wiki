@@ -15,3 +15,12 @@ Therefore, in order to implement a new feature, one must create a package with t
 * Systems/
 * Scripts/
 * Events/
+
+
+
+When certain parts of code are used by many features it is wise to place them in a the **Common** Package which follows the same form as previously described.
+
+
+
+
+
