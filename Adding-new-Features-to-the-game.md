@@ -18,9 +18,10 @@ Therefore, in order to implement a new feature, one must create a package with t
 
 
 
-When certain parts of code are used by many features it is wise to place them in a the **Common** Package which follows the same form as previously described.
+When certain parts of code are used by many features it is wise to place them in the **Common** Package which follows the same form as previously described.
 
 
-
+Every time in new feature is implemented in must be done in a seperate branch named with the feature's name.
+Once the feature is done it is merged in the dev branch.
 
 
