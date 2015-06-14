@@ -1,7 +1,7 @@
 Possible functionnality that could benefit from being scripted
 * AI, Behaviour Trees
-* UI MUST be scripted
-* Game Events and Firering
+* UI
+* Game Events (receive + send)
 * Game Rules
 * Creation of new entities from XML files on the fly
 * Map loading
