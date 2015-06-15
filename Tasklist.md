@@ -12,3 +12,4 @@ Highest priority tasks
 * [ ] Camera Bounds
 * [ ] Some more Audio
 * [ ] End Game Screen
+* [ ] Make Audio system not crash when an audio file does not exist
