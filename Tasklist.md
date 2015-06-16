@@ -13,3 +13,10 @@ Highest priority tasks
 * [ ] Some more Audio
 * [ ] End Game Screen
 * [ ] Make Audio system not crash when an audio file does not exist
+
+
+
+Low Priority
+* [ ] Use HashValue instead of strings for components or other string comparison (event system?)
+
+
