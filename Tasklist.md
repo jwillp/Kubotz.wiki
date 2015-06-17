@@ -13,7 +13,8 @@ Highest priority tasks
 * [ ] Some more Audio
 * [ ] End Game Screen
 * [ ] Make Audio system not crash when an audio file does not exist
-
+* [ ] Grabbable Ledge
+* [ ] Complete Moveset using character Controller
 
 
 Low Priority
