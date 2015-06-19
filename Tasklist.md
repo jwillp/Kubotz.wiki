@@ -15,6 +15,7 @@ Highest priority tasks
 * [ ] Make Audio system not crash when an audio file does not exist
 * [ ] Grabbable Ledge
 * [ ] Complete Moveset using character Controller
+* [ ] When a script is reloaded it crashes (probably need to lock the game engine and unloack when reload is finished, maybe manage this with even?)
 
 
 Low Priority
