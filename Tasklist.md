@@ -1,4 +1,5 @@
 Highest priority tasks
+* [ ] Replace all the handleInput() methods of the system to make them react to GameEvents instead
 * [ ] Scripting System for the whole engine with a scripting language
 * [ ] Game HUD (Cooldowns, HP bars, head sprite)
 * [ ] Config Editor
