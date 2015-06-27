@@ -17,7 +17,7 @@ Highest priority tasks
 * [ ] Grabbable Ledge
 * [ ] Complete Moveset using character Controller
 * [x] When a script is reloaded it crashes (probably need to lock the game engine and unloack when reload is finished, maybe manage this with even?)
-
+* [ ] Reload map while playing
 
 Low Priority
 * [ ] Use HashValue instead of strings for components or other string comparison (event system?)
