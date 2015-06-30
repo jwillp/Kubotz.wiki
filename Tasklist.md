@@ -3,6 +3,7 @@
 High Priority
 * [ ] Replace all the handleInput() methods of the systems to make them react to GameEvents instead
 * [x] Scripting System for the whole engine with a scripting language
+* [ ] Load entities from XML files
 * [ ] SpriteOverLayComponent (SpriteCollectionComponent with many sprites? Sub entities?)
 * [ ] Make Audio system not crash when an audio file does not exist
 * [x] When a script is reloaded it crashes (probably need to lock the game engine and unloack when reload is finished, maybe manage this with even?)
