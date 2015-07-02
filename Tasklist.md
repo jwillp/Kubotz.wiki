@@ -11,7 +11,7 @@ High Priority
 Low Priority
 * [ ] Use HashValue instead of strings for components or other string comparison (event system?)
 * [ ] Reload map while playing
-
+* [ ] Color Replacement
 
 ## Gameplay Tasklist
 High priority
