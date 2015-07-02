@@ -16,6 +16,7 @@ Low Priority
 ## Gameplay Tasklist
 High priority
 * [ ] Wall Jumps
+* [ ] Roll dodge
 * [ ] Ledge grab
 * [ ] Game HUD (Cooldowns, HP bars, head sprite)
 * [ ] Config Editor
