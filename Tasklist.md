@@ -8,6 +8,10 @@ High Priority
 * [x] Make Audio system not crash when an audio file does not exist
 * [x] When a script is reloaded it crashes (probably need to lock the game engine and unloack when reload is finished, maybe manage this with even?)
 
+
+* [ ] Cleaner Graphics API
+* [ ] Cleaner Physics API
+
 Low Priority
 * [ ] Use HashValue instead of strings for components or other string comparison (event system?)
 * [ ] Reload map while playing
